@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class Rotator : MonoBehaviour
 {
-    public float rotationSpeed = 100f;
+    [SerializeField] private float _rotationSpeed = 100f;
 
     private void Update()
     {
-        transform.Rotate(0, rotationSpeed * Time.deltaTime, 0);
+        transform.Rotate(0, _rotationSpeed * Time.deltaTime, 0);
     }
 }

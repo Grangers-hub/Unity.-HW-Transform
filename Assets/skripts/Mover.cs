@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class Mover : MonoBehaviour
 {
-    public float moveSpeed = 3f;
+    [SerializeField] private float _moveSpeed = 3f;
 
     private void Update()
     {
-        transform.Translate(Vector3.forward * moveSpeed * Time.deltaTime);
+        transform.Translate(Vector3.forward * _moveSpeed * Time.deltaTime);
     }
 }

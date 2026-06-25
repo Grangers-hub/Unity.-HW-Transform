@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class Scaler : MonoBehaviour
 {
-    public float scaleSpeed = 0.5f;
+    [SerializeField] private float _scaleSpeed = 0.5f;
 
     private void Update()
     {
-        transform.localScale += Vector3.one * scaleSpeed * Time.deltaTime;
+        transform.localScale += Vector3.one * _scaleSpeed * Time.deltaTime;
     }
 }
